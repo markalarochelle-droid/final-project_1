@@ -1632,11 +1632,15 @@ footer {
 }
 
 .footer__column--link {
+  color: #f7fafc
   display: block;
-  font-size: 14px;
+  font-size: 14px;  
   line-height: 1.5;
-  margin-bottom: 12px;
-  font-color: #ffff;
+  font-weight: 500;
+  position: relative;
+  margin-bottom: 12px; 
+  cursor: pointer;
+
 }
 
 .footer__bottom {
