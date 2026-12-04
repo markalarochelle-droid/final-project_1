@@ -590,7 +590,7 @@ QUALITY WORK ↓
 /* Mobile: scale heading & grid offset */
 @media (max-width: 640px) {
   .section__title {
-    font-size: 32px;
+    font-size: 32px;  
   }
 
   .section__para {
@@ -1620,21 +1620,27 @@ footer {
   flex-wrap: wrap;
 }
 
+.footer__column {
+  display: flex;
+  flex-direction: column;
+}
+
 .footer__column--title {
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 24px;
 }
 
-.footer__link {
+.footer__column--link {
   display: block;
   font-size: 14px;
   line-height: 1.5;
   margin-bottom: 12px;
+  font-color: #ffff;
 }
 
 .footer__bottom {
-  width: 64px;
+  width: 100%;
   display: flex;
   justify-content: space-between;
   align-items: center;
