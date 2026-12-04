@@ -170,8 +170,6 @@ nav {
   color: #fff;
 }
 
-
-
 .btn__menu {
   display: none;
   background: transparent;
@@ -1632,7 +1630,7 @@ footer {
 }
 
 .footer__column--link {
-  color: #f7fafc
+  color: #f7fafc;
   display: block;
   font-size: 14px;  
   line-height: 1.5;
@@ -1727,11 +1725,11 @@ footer {
   }
 
   .footer__columns {
-    text-align: center;
+    flex-direction: column; align-items: center;
   }
 
   .footer__column {
-    width: 50%;
+    width: 100%;
     align-items: center;
     margin-bottom: 32px;
   }
