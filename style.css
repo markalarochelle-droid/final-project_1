@@ -661,6 +661,9 @@ STEPS ↓
 }
 
 @media (max-width: 1024px) {
+  .nav__links{
+    display: none;
+  }
   .steps__img--wrapper {
     max-width: 511.2px;
     margin: 0 auto 64px;
@@ -851,7 +854,7 @@ VALUES ↓
   padding-right: 24px;
 }
 
-.value:last-child {
+.value:nth-child(1) {
   padding-right: 0;
 }
 
@@ -860,7 +863,7 @@ VALUES ↓
   align-items: center;
 }
 
-.value__img-wrapper {
+.value__img--wrapper {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -872,7 +875,7 @@ VALUES ↓
   background-color: #9ae6b4;
 }
 
-.value:last-child .value__img--wrapper {
+.value:nth-child(2) .value__img--wrapper {
   background-color: #feb2b2;
 }
 
@@ -1624,6 +1627,7 @@ footer {
 }
 
 .footer__column--title {
+  color: #f7fafc;
   font-size: 16px;
   font-weight: 700;
   margin-bottom: 24px;
