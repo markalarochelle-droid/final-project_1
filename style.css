@@ -84,6 +84,7 @@ nav {
 }
 
 .row.nav__row {
+  flex-direction: row;
   padding: 0 24px;
   width: 100%;
 }
@@ -1356,6 +1357,10 @@ TESTIMONIALS ↓
     padding: 72px 24px;
   }
 
+  h1 {
+    font-size: 30px;
+  }
+
   .testimonials__img {
     width: 100%;
     max-width: 480px;
@@ -1642,7 +1647,14 @@ footer {
   position: relative;
   margin-bottom: 12px; 
   cursor: pointer;
+}
 
+.footer__divider {
+  width: 100%;
+  height: 2px;
+  margin: 64px;
+  background: rgb(116, 44, 255);
+  
 }
 
 .footer__bottom {
