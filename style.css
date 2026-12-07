@@ -272,15 +272,6 @@ h1 {
   align-items: center;
 }
 
-@media (max-width: 640px) {
-  position: static;
-  padding: 16px 0;
-  padding-left: 32px;
-  line-height: 1.5;
-  flex-direction: column;
-  height: auto;
-}
-
 .header__email--input {
   width: 100%;
   border-radius: 500px;
@@ -1932,5 +1923,38 @@ MOBILE RESPONSIVENESS ↓
 
   main {
     margin-bottom: 80px;
+  }
+}
+
+
+
+/*
+
+ADDED STYLING
+
+*/
+
+@media (max-width: 640px) {
+  .header__description {
+    width: 100%;
+    text-align: center;
+  }
+
+  .header__email {
+    flex-direction: column;
+    height: auto;
+    margin: 0 auto;
+  }
+
+  .header__email--input {
+    position: static;
+    padding: 20px 32px;
+  }
+
+  .header__email--btn {
+    width: 100%;
+    height: auto;
+    padding: 16px 0;
+    margin: 16px 0 0;
   }
 }
