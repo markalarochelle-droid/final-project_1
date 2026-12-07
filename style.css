@@ -254,6 +254,10 @@ header .row {
   width: 40%;
 }
 
+h1 {
+  font-size: 30px;
+}
+
 .header__description--para {
   margin: 32px 0;
 }
